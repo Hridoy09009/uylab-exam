@@ -1,0 +1,359 @@
+/* // X-Small devices (portrait phones, less than 576px)
+// No media query for `xs` since this is the default in Bootstrap */
+@media (min-width: 320px) and (max-width: 575px) {
+
+html,
+body {
+  overflow-x: hidden;
+  width: 100%;
+  scroll-behavior: smooth;
+  overflow-y: scroll;
+  position: relative;
+
+
+
+}
+
+.section {
+  width: 100%;
+}
+
+  .padding {
+    padding: 10px 0px 25px;
+  }
+
+  .btn-12 span {
+    width: 125px;
+    height: 41px;
+    margin-left: 47px;
+    text-align: center;
+  }
+
+  .davil {
+    padding: -25px 43px 16px 0px;
+    margin-left: 50px;
+    padding-left: 24px;
+  }
+
+  .davil img {
+
+    height: 306px;
+    width: 277px;
+    border-radius: 50%;
+
+
+  }
+
+  .hero_text {
+    margin-top: -8px;
+  }
+
+  .h5,
+  h5 {
+    font-size: 17px;
+  }
+
+  .hero_icon i {
+    font-size: 31px;
+    margin: 15px 5px;
+
+  }
+
+  .common_heading {
+    margin: 0px 0px 100px 30px;
+    padding-left: 35px;
+  }
+
+  .amer_img {
+    height: 318px;
+    width: 246px;
+    margin-left: 124px;
+  }
+
+  .amer_con {}
+
+  .amer_con h2 {
+    font-size: 38px;
+    margin: 20px -140px 0px 0px;
+  }
+
+  .amer_con p {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 40px;
+  }
+
+  .amer_info {
+    margin-left: 10px;
+  }
+
+  .common_heading1 {
+    font-weight: 700;
+    margin: -4px 0px 50px 0px;
+  }
+
+  .feature-card {
+    margin-left: 20px;
+  }
+
+  .skill_part {
+    margin: 80px 20px;
+    padding: 80px 20px;
+    color: rgb(49, 134, 186);
+    font-family: sans-serif;
+  }
+
+  .features {
+    padding: 200px 0px 100px;
+  }
+
+  ol.steps {
+
+
+
+    max-width: 243px;
+    margin: 0 auto;
+    counter-reset: section-number;
+  }
+
+  .block--left {
+    grid-column: 1;
+    text-align: right;
+    margin-top: -6px;
+  }
+
+  .block--left {
+    grid-column: 1;
+    text-align: left;
+    margin-top: -6px;
+  }
+.feature-card {
+  
+    width: 325px;
+    margin-left: 70px;
+ 
+}
+
+.Contact_part form {
+    margin-left: 3px;
+}
+}
+/* // Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) and (max-width: 767px) {
+  .padding {
+    padding: 10px 0px 25px;
+  }
+
+  .btn-12 span {
+    width: 125px;
+    height: 41px;
+    margin-left: 47px;
+    text-align: center;
+  }
+
+  .davil {
+    padding: -25px 43px 16px 0px;
+    margin-left: 50px;
+    padding-left: 24px;
+  }
+
+  .davil img {
+
+    height: 306px;
+    width: 277px;
+    border-radius: 50%;
+
+
+  }
+
+  .hero_text {
+    margin-top: -8px;
+  }
+
+  .h5,
+  h5 {
+    font-size: 17px;
+  }
+
+  .hero_icon i {
+    font-size: 31px;
+    margin: 15px 5px;
+
+  }
+
+  .common_heading {
+    margin: 0px 0px 100px 30px;
+    padding-left: 35px;
+  }
+
+  .amer_img {
+    height: 318px;
+    width: 246px;
+    margin-left: 124px;
+  }
+
+  .amer_con {}
+
+  .amer_con h2 {
+    font-size: 38px;
+    margin: 20px -140px 0px 0px;
+  }
+
+  .amer_con p {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 40px;
+  }
+
+  .amer_info {
+    margin-left: 10px;
+  }
+
+  .common_heading1 {
+    font-weight: 700;
+    margin: -4px 0px 50px 0px;
+  }
+
+  .feature-card {
+    margin-left: 20px;
+  }
+
+  .skill_part {
+    margin: 80px 20px;
+    padding: 80px 20px;
+    color: rgb(49, 134, 186);
+    font-family: sans-serif;
+  }
+
+  .features {
+    padding: 200px 0px 100px;
+  }
+
+  ol.steps {
+
+
+
+    max-width: 243px;
+    margin: 0 auto;
+    counter-reset: section-number;
+  }
+
+  .block--left {
+    grid-column: 1;
+    text-align: right;
+    margin-top: -6px;
+  }
+
+  .block--left {
+    grid-column: 1;
+    text-align: left;
+    margin-top: -6px;
+  }
+}
+
+/* // Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) and (max-width: 991px) {
+  .padding {
+    padding: 10px 0px 25px;
+}
+.btn-12 span {
+    width: 125px;
+    height: 41px;
+    margin-left: 47px;
+    text-align: center;
+}
+
+.davil {
+    padding: -25px 43px 16px 0px;
+    margin-left: 50px;
+    padding-left: 24px;
+}
+.davil img {
+
+    height: 306px;
+    width: 277px;
+    border-radius: 50%;
+ 
+  
+}
+.hero_text {
+    margin-top: -8px;
+}
+
+.h5, h5 {
+    font-size: 17px;
+}
+.hero_icon i {
+    font-size: 31px;
+    margin: 15px 5px;
+
+}
+.common_heading {
+    margin: 0px 0px 100px 30px;
+    padding-left: 35px;
+}
+.amer_img {
+    height: 318px;
+    width: 246px;
+    margin-left: 124px;
+}
+.amer_con {
+  
+}
+.amer_con h2 {
+    font-size: 38px;
+    margin: 20px -140px 0px 0px;
+}
+
+.amer_con p {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 40px;
+}
+.amer_info {
+    margin-left: 10px;
+}
+.common_heading1 {
+    font-weight: 700;
+    margin: -4px 0px 50px 0px;
+}
+.feature-card {
+    margin-left: 20px;
+}
+.skill_part {
+  margin:80px 20px ;
+    padding: 80px 20px;
+    color: rgb(49, 134, 186);
+    font-family: sans-serif;
+}
+.features {
+    padding: 200px 0px 100px;
+}
+ol.steps {
+ 
+ 
+  
+    max-width: 243px;
+    margin: 0 auto;
+    counter-reset: section-number;
+}
+.block--left {
+    grid-column: 1;
+    text-align: right;
+    margin-top: -6px;
+}
+.block--left {
+    grid-column: 1;
+    text-align: left;
+    margin-top: -6px;
+}
+}
+
+/* // Large devices (desktops, 992px and up) */
+@media (min-width: 992px) and (max-width: 1199px) {}
+
+/* // X-Large devices (large desktops, 1200px and up) */
+@media (min-width:1200px) and (max-width: 1399px) {}
+
+/* // XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width:1400px) {}
